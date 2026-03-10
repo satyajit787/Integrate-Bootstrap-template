@@ -1,0 +1,565 @@
+.banner-image {
+    height: 700px;
+    width: 100%;
+}
+
+/* about section */
+
+.about-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.about-text {
+    flex: 1 1 400px;
+    padding: 20px;
+    font-size: 1.1rem;
+    color: var(--text-gray);
+    text-align: justify;
+}
+
+/* learn More button */
+.learn-btn {
+    font-size: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: inline-block;
+    text-align: center;
+    font-weight: bold;
+    padding: 7px 21px;
+    border: 3px solid var(--text-gray);
+    border-radius: 2px;
+    background-color: white;
+    position: relative;
+    text-decoration: none;
+    transition: 0.3s ease all;
+    z-index: 1;
+}
+
+.learn-btn a {
+    text-decoration: none;
+    color: var(--blue-color);
+}
+
+.learn-btn:before {
+    transition: 0.5s all ease;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    right: 50%;
+    bottom: 0;
+    opacity: 0;
+    content: '';
+    background-color: var(--blue-color);
+    z-index: -1;
+}
+
+.learn-btn:hover,
+.learn-btn:focus {
+    color: white;
+    border: 3px solid var(--blue-color);
+}
+
+.learn-btn:hover a {
+    color: white;
+}
+
+.learn-btn:hover:before,
+.learn-btn:focus:before {
+    transition: 0.5s all ease;
+    left: 0;
+    right: 0;
+    opacity: 1;
+}
+
+.learn-btn:active {
+    transform: scale(0.9);
+}
+
+
+.about-image img {
+    width: 90%;
+}
+
+.about-image {
+    width: 50%;
+    /* height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); */
+}
+
+
+/* course overview  */
+
+.course-card {
+    width: 320px;
+    height: auto;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+}
+
+.course-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.course-image img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.card-title::after {
+    content: '';
+    display: block;
+    width: 35px;
+    height: 3px;
+    background-color: var(--yellow-color);
+    margin-top: 5px;
+    border-radius: 2px;
+}
+
+.card-description {
+    font-size: 16px;
+    color: var(--text-gray);
+}
+
+.card-points {
+    padding-left: 30px !important;
+}
+
+.card-points li::marker {
+    color: var(--yellow-color);
+}
+
+.course-view-btn {
+    position: relative;
+    width: 135px;
+    height: 37px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 5px;
+    border: 0;
+    background-color: var(--blue-color);
+}
+
+.course-view-btn,
+.button__icon,
+.button__text {
+    transition: all 0.3s;
+}
+
+.course-view-btn .button__text {
+    transform: translateX(13px);
+    color: #fff;
+    font-weight: 600;
+}
+
+.course-view-btn .button__icon {
+    position: absolute;
+    transform: translateX(85px);
+    height: 100%;
+    width: 35px;
+    background-color: var(--blue-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.course-view-btn .svg {
+    width: 30px;
+    stroke: #fff;
+}
+
+.course-view-btn:hover {
+    background: var(--blue-color);
+}
+
+.course-view-btn:hover .button__text {
+    color: transparent;
+}
+
+.course-view-btn:hover .button__icon {
+    width: 100%;
+    transform: translateX(-5px);
+}
+
+/* From Uiverse.io by adamgiebl */
+.view-allcourse-btn {
+    position: relative;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 0.05em;
+    border-radius: 0.8em;
+    cursor: pointer;
+    border: none;
+    background: #2156cd;
+    /* background: #4a00e0; */
+    /* background: linear-gradient(to right, #8e2de2, #4a00e0); */
+    overflow: hidden;
+}
+
+.view-allcourse-btn svg {
+    width: 1.2em;
+    height: 1.2em;
+    margin-right: 0.5em;
+}
+
+.view-allcourse-btn span a {
+    color: ghostwhite;
+    text-decoration: none;
+    position: relative;
+    z-index: 10;
+    transition: color 0.4s;
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+.view-allcourse-btn::before,
+.view-allcourse-btn::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.view-allcourse-btn::before {
+    content: "";
+    background: #000;
+    width: 120%;
+    left: -10%;
+    transform: skew(30deg);
+    transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.view-allcourse-btn:hover::before {
+    transform: translate3d(100%, 0, 0);
+}
+
+.view-allcourse-btn:active {
+    transform: scale(0.95);
+}
+
+
+/* questions */
+
+.faculty-question {
+    background: #f1f3f5;
+}
+
+.questions-item {
+    background-color: white;
+    border-radius: 8px;
+    width: 700px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.question-and-icon1{
+    background-color: transparent;
+    border: 0;
+    margin: 0;
+}
+
+.faculty-answer1{
+    display: none;
+}
+
+.question-and-icon2{
+    background-color: transparent;
+    border: 0;
+    margin: 0;
+}
+
+.faculty-answer2{
+    display: none;
+}
+
+.question-and-icon3{
+    background-color: transparent;
+    border: 0;
+    margin: 0;
+}
+
+.faculty-answer3{
+    display: none;
+}
+
+.question-and-icon4{
+    background-color: transparent;
+    border: 0;
+    margin: 0;
+}
+
+.faculty-answer4{
+    display: none;
+}
+
+/* Why Choose Us Section */
+
+.choose-cards {
+    background-color: var(--blue-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.choose-card {
+    width: 300px;
+}
+
+.choose-icon {
+    font-size: 3rem;
+    color: var(--yellow-color);
+    margin-bottom: 0px;
+    transform: translateX(-12px);
+}
+
+.choose-count {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--yellow-color);
+    letter-spacing: 2px;
+}
+
+
+/* Reviews Section */
+
+.reviews {
+    padding: 80px 0;
+    background: #f1f3f5;
+}
+
+.review-card {
+    width: 320px;
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.review-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.reviewer-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 15px;
+}
+
+.reviewer-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.reviewer-info h4 {
+    margin-bottom: 5px;
+}
+
+.stars {
+    color: #fdbb2d;
+    margin-bottom: 5px;
+}
+
+.review-date {
+    font-size: 0.9rem;
+    color: #999;
+}
+
+.review-content {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* admission information */
+        .admission-section {
+            margin-top: 80px !important;
+            background-color: var(--blue-color);
+            color: white;
+            padding: 60px 0;
+            margin: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .admission-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .admission-heading {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .admission-subheading {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .admission-btn {
+            background-color: var(--yellow-color) !important;
+            border: none;
+            padding: 14px 35px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .admission-btn:hover {
+            background-color: #f8f9fa;
+            color: var(--black-color) !important;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .admission-features {
+            margin-top: 40px;
+        }
+        
+        .feature-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .feature-icon {
+            background: rgba(255, 255, 255, 0.2);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+        }
+
+        
+@media (max-width:991px) {
+    .dropdown-menu {
+        background-color: var(--blue-color) !important;
+        border: 0 !important;
+        margin-left: 30px !important;
+        list-style-type: inside !important;
+    }
+
+    .dropdown-item {
+        color: var(--white-color) !important;
+    }
+
+    .dropdown-menu li::marker {
+        color: var(--white-color) !important;
+    }
+}
+
+@media (max-width:576px) {
+
+         .admission-heading {
+                font-size: 2.2rem;
+            }
+            
+            .admission-subheading {
+                font-size: 1.1rem;
+            }
+
+    .questions-item {
+        width: 100%;
+    }
+
+    .banner-image {
+        height: 300px;
+    }
+
+    .about-item {
+        justify-content: center;
+    }
+
+    .about-image {
+        width: 80%;
+        margin-top: 20px;
+    }
+}
+
+@media (min-width:577px) and (max-width:768px) {
+
+         .admission-heading {
+                font-size: 2.2rem;
+            }
+            
+            .admission-subheading {
+                font-size: 1.1rem;
+            }
+
+    .questions-item {
+        width: 100%;
+    }
+
+    .banner-image {
+        height: 450px;
+    }
+
+    .about-item {
+        justify-content: center;
+    }
+
+    .about-image {
+        width: 80%;
+        margin-top: 20px;
+    }
+}
+
+@media (min-width:769px) and (max-width:1440px) {
+    .banner-image {
+        height: 600px;
+    }
+
+    .about-item {
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+    }
+
+}
+
+.faq-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.rotate-icon {
+  transform: rotate(180deg);
+  transition: 0.3s ease;
+}
